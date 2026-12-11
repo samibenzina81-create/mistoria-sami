@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101b19">
+  <meta name="description" content="SAMI — A world of imagination and endless discovery.">
+  <title>SAMI — MISTORIA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <canvas id="snow" aria-hidden="true"></canvas>
+
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Sami home">
+      <span class="brand-mark">✳</span><span>MISTORIA <small>BY SAMI</small></span>
+    </a>
+    <nav class="nav" id="nav">
+      <a href="#about">My world</a>
+      <a href="#discover">Discover</a>
+      <a href="#journal">Fragments</a>
+    </nav>
+    <button class="sound-toggle" id="soundToggle" type="button" aria-expanded="false" aria-controls="soundPanel">
+      <span class="sound-dot"></span><span id="soundLabel">SOUND OFF</span>
+    </button>
+    <div class="sound-panel" id="soundPanel" hidden>
+      <div class="sound-panel-head">
+        <div><span class="eyebrow">FOREST SOUNDscape</span><strong>Listen to the wild</strong></div>
+        <button class="sound-close" id="soundClose" type="button" aria-label="Close sound controls">×</button>
+      </div>
+      <button class="sound-play" id="soundPlay" type="button"><span>▶</span> PLAY AMBIENCE</button>
+      <label class="sound-range"><span>Forest atmosphere <small>wind & distant birds</small></span><input id="forestVolume" type="range" min="0" max="100" value="34"></label>
+      <label class="sound-range"><span>Wolves <small>occasional distant howls</small></span><input id="wolfVolume" type="range" min="0" max="100" value="16"></label>
+      <label class="sound-range"><span>Pigeons <small>soft, occasional cooing</small></span><input id="pigeonVolume" type="range" min="0" max="100" value="13"></label>
+      <p class="sound-hint" id="soundHint">Press play to enter the forest. Audio starts only after your click.</p>
+    </div>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-image" aria-hidden="true"></div>
+      <div class="hero-vignette" aria-hidden="true"></div>
+      <div class="hero-content">
+        <p class="eyebrow reveal"><span></span> A PERSONAL UNIVERSE BY SAMI</p>
+        <h1 class="reveal delay-1">A world of<br><em>endless wonder.</em></h1>
+        <p class="hero-copy reveal delay-2">A world of imagination and endless discovery.<br>Created to wander, wonder, and find something new.</p>
+        <a class="explore-button reveal delay-3" href="#about">
+          <span>ENTER MY WORLD</span><b>↗</b>
+        </a>
+      </div>
+      <div class="hero-signature reveal"><span class="signature-rule"></span><span>THIS IS MY LITTLE UNIVERSE</span></div>
+      <div class="hero-side-note">DREAM BEYOND THE ORDINARY</div>
+      <div class="scroll-indicator"><span></span> SCROLL TO EXPLORE</div>
+    </section>
+
+    <section class="about section-pad" id="about">
+      <div class="section-kicker reveal"><span>01</span><i></i> THE PERSON BEHIND THE WORLD</div>
+      <div class="about-grid">
+        <div class="portrait-wrap reveal">
+          <div class="portrait-frame">
+            <img id="samiPortrait" src="assets/sami-photo.jpg" alt="Portrait of Sami">
+            <span class="portrait-corner top-left"></span><span class="portrait-corner bottom-right"></span>
+          </div>
+          <div class="portrait-caption"><span>THE CREATOR</span><span>01 / SAMI</span></div>
+        </div>
+        <div class="about-copy reveal delay-1">
+          <p class="eyebrow">A LITTLE INTRODUCTION</p>
+          <h2>Hello, I'm<br><em>Sami.</em></h2>
+          <p class="about-lead">Curious by nature. Inspired by the unknown. Always discovering something new.</p>
+          <p>This is more than a website. It is a small corner of the internet where imagination meets the calm of nature — a place for ideas, experiments, memories, and things still waiting to be created.</p>
+          <div class="signature">SAMI <span>✳</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="manifesto">
+      <div class="manifesto-bg"></div>
+      <div class="manifesto-overlay"></div>
+      <div class="manifesto-content reveal">
+        <span class="manifesto-star">✳</span>
+        <p class="eyebrow">MY PERSONAL MOTTO</p>
+        <h2>Stay curious.<br><em>Keep becoming.</em></h2>
+        <p>There is always another path, another idea, another world to discover.</p>
+      </div>
+    </section>
+
+    <section class="discover section-pad" id="discover">
+      <div class="section-kicker reveal"><span>02</span><i></i> THINGS THAT INSPIRE ME</div>
+      <div class="discover-heading reveal">
+        <h2>Endless paths.<br><em>One curious mind.</em></h2>
+        <p>A few of the worlds I love to explore. This space can grow with every new interest and project.</p>
+      </div>
+      <div class="interest-grid">
+        <article class="interest-card interest-large reveal">
+          <img src="https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1400&q=85" alt="Quiet forest with sunlight between trees">
+          <div class="interest-shade"></div>
+          <div class="interest-content"><span>01 / EXPLORATION</span><h3>Nature &<br>quiet places</h3><p>Finding calm in the beauty of the world.</p></div>
+        </article>
+        <article class="interest-card reveal delay-1">
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1000&q=85" alt="Computer circuit board">
+          <div class="interest-shade"></div>
+          <div class="interest-content"><span>02 / CREATION</span><h3>Technology<br>& creativity</h3><p>Turning curious ideas into real things.</p></div>
+        </article>
+        <article class="interest-card reveal delay-2">
+          <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=1000&q=85" alt="Dreamy sunrise landscape">
+          <div class="interest-shade"></div>
+          <div class="interest-content"><span>03 / GROWTH</span><h3>Learning<br>& discovery</h3><p>Every day is a chance to know more.</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="journal section-pad" id="journal">
+      <div class="section-kicker reveal"><span>03</span><i></i> FRAGMENTS OF MY WORLD</div>
+      <div class="journal-head reveal">
+        <h2>Ideas become<br><em>memories.</em></h2>
+        <p>A place for personal notes, future projects, and little things worth remembering.</p>
+      </div>
+      <div class="notes-grid">
+        <article class="note-card reveal">
+          <span class="note-number">01 — IMAGINATION</span><div class="note-icon">✧</div>
+          <h3>Think beyond</h3><p>Let your imagination travel further than the places you already know.</p>
+          <span class="note-bottom">A THOUGHT BY SAMI <b>↗</b></span>
+        </article>
+        <article class="note-card reveal delay-1">
+          <span class="note-number">02 — CURIOSITY</span><div class="note-icon">❋</div>
+          <h3>Never stop learning</h3><p>Every new skill opens a door to a world you have not seen before.</p>
+          <span class="note-bottom">A THOUGHT BY SAMI <b>↗</b></span>
+        </article>
+        <article class="note-card reveal delay-2">
+          <span class="note-number">03 — POSSIBILITY</span><div class="note-icon">☼</div>
+          <h3>Make it real</h3><p>Small steps, brave ideas, and the patience to bring something to life.</p>
+          <span class="note-bottom">A THOUGHT BY SAMI <b>↗</b></span>
+        </article>
+      </div>
+    </section>
+
+    <section class="closing">
+      <div class="closing-bg"></div>
+      <div class="closing-content reveal">
+        <span class="closing-star">✳</span>
+        <p class="eyebrow">THANK YOU FOR WANDERING HERE</p>
+        <h2>This is only<br><em>the beginning.</em></h2>
+        <p class="closing-signature">— SAMI</p>
+        <a href="#home" class="back-top">BACK TO THE BEGINNING ↑</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="brand" href="#home"><span class="brand-mark">✳</span><span>MISTORIA <small>BY SAMI</small></span></a>
+    <span class="footer-quote">A WORLD OF IMAGINATION AND ENDLESS DISCOVERY.</span>
+    <span class="copyright">© 2026 SAMI</span>
+  </footer>
+  <div class="sound-entry" id="soundEntry">
+    <div class="entry-card">
+      <span>✳ MISTORIA</span>
+      <h2>Enter the forest</h2>
+      <p>A quiet world is waiting for you.</p>
+      <button id="enterForest" type="button">ENTER WITH SOUND ↗</button>
+      <small>Best experienced with headphones</small>
+    </div>
+  </div>
+  <audio id="forestAudio" src="assets/audio/forest.mp3" preload="none" loop></audio>
+  <audio id="wolfAudio" src="assets/audio/wolves.mp3" preload="none"></audio>
+  <audio id="pigeonAudio" src="assets/audio/pigeons.mp3" preload="none"></audio>
+  <script src="script.js"></script>
+</body>
+</html>
