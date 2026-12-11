@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#263c32"/><stop offset="1" stop-color="#101b19"/></linearGradient>
+  <radialGradient id="mist"><stop stop-color="#a9b9ae" stop-opacity=".32"/><stop offset="1" stop-color="#a9b9ae" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="800" height="1000" fill="url(#bg)"/>
+<circle cx="400" cy="350" r="360" fill="url(#mist)"/>
+<g fill="#0a1511" opacity=".72">
+ <path d="M0 700L100 360l100 340 70-220 90 220 100-390 110 390 90-260 90 260 70-210 80 210v300H0z"/>
+ <path d="M80 1000V590l-65 90h45l-70 95h75l-55 75h70v150zm620 0V560l-70 100h50l-70 100h70l-50 75h70v165z"/>
+</g>
+<text x="400" y="840" fill="#dce7de" font-family="Georgia,serif" font-size="46" text-anchor="middle" letter-spacing="12">SAMI</text>
+<text x="400" y="890" fill="#a9b9ae" font-family="Arial,sans-serif" font-size="17" text-anchor="middle" letter-spacing="7">YOUR PORTRAIT GOES HERE</text>
+</svg>
